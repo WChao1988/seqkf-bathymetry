@@ -14,6 +14,10 @@ authors:
     email: wangchaoanhui@126.com
 repository-code: "https://github.com/WChao1988/seqkf-bathymetry"
 license: MIT
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24968954"
+    description: "Zenodo archive of this software"
 keywords:
   - seafloor topography
   - bathymetric inversion

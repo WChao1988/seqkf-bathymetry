@@ -1,8 +1,7 @@
 # SeqKF: Sequential Kalman Assimilation for Seafloor Topography
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
-<!-- Replace zenodo.XXXXXXX with your concept DOI after archiving (see below). -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24968954.svg)](https://doi.org/10.5281/zenodo.24968954)
 
 Reproducibility package for the manuscript *"Sequential Kalman Assimilation of
 Shipborne Soundings with a Gravity-Based Physical Prior for Seafloor Topography
