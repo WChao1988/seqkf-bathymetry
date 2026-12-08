@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "SeqKF: Sequential Kalman Assimilation for Seafloor Topography"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Xiaohui
+  - family-names: Wang
+    given-names: Jiarong
+  - family-names: Hua
+    given-names: Luting
+  - family-names: Wang
+    given-names: Chao
+    email: wangchaoanhui@126.com
+repository-code: "https://github.com/WChao1988/seqkf-bathymetry"
+license: MIT
+keywords:
+  - seafloor topography
+  - bathymetric inversion
+  - SWOT gravity
+  - Kalman filter
+  - data assimilation
+  - uncertainty quantification
+references:
+  - type: article
+    title: "Heteroscedastic uncertainty quantification for GGM-inverted bathymetry: A zero-mean Laplace distribution framework"
+    authors:
+      - family-names: Wang
+        given-names: Chao
+      - family-names: Zhan
+        given-names: Jieru
+      - family-names: Hua
+        given-names: Luting
+      - family-names: Deng
+        given-names: Ziwei
+      - family-names: Liu
+        given-names: Xiaohui
+    journal: "Computational Geosciences"
+    volume: 30
+    issue: 5
+    pages: 98
+    year: 2026
+    doi: "10.1007/s10596-026-10498-3"

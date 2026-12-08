@@ -1,5 +1,9 @@
 # SeqKF: Sequential Kalman Assimilation for Seafloor Topography
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+<!-- Replace zenodo.XXXXXXX with your concept DOI after archiving (see below). -->
+
 Reproducibility package for the manuscript *"Sequential Kalman Assimilation of
 Shipborne Soundings with a Gravity-Based Physical Prior for Seafloor Topography
 Construction and Flow-Dependent Uncertainty"*.
@@ -101,6 +105,16 @@ python prepare_data.py --ocean2 /path/to/OceanSimple
   lightweight package to keep verification fast and dependency-free.
 - Random seeds control the spatial-block fitting/validation split; the held-out
   test set is fixed.
+
+## Archiving on Zenodo (get a citable DOI)
+
+1. Sign in at https://zenodo.org with your GitHub account.
+2. Go to https://zenodo.org/account/settings/github/ and enable the
+   `WChao1988/seqkf-bathymetry` repository.
+3. Create a GitHub **Release** (e.g. `v1.0.0`) on the repository's Releases page.
+   Zenodo automatically archives the release and mints a DOI.
+4. Copy the **concept DOI** (the one that always resolves to the latest version)
+   and replace `zenodo.XXXXXXX` in the badge above and in `CITATION.cff`.
 
 ## Citation
 
