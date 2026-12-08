@@ -1,0 +1,34 @@
+
+========== run_accuracy.py ==========
+[mariana] seed 10: GGM=147.0 laplace=134.1
+D:\Python311\Lib\site-packages\scipy\stats\_stats_py.py:1251: RuntimeWarning: divide by zero encountered in divide
+  var *= (n / (n-ddof))  # to avoid error on division by zero
+D:\Python311\Lib\site-packages\scipy\stats\_stats_py.py:1251: RuntimeWarning: invalid value encountered in scalar multiply
+  var *= (n / (n-ddof))  # to avoid error on division by zero
+
+=== RMSE (mean +/- std) ===
+mariana: GGM 147.0 | SeqKF-laplace 134.1 (paired t p=nan)
+
+========== run_ablation.py ==========
+[mariana] gravity gain=32.8% (476.6->320.4); Laplace 134.1 vs Gaussian 141.3
+
+========== run_analysis.py ==========
+[mariana] roughness done
+Traceback (most recent call last):
+  File "D:\OceanSimple\wangting\seqkf_bathymetry\experiments\run_analysis.py", line 176, in <module>
+    main()
+  File "D:\OceanSimple\wangting\seqkf_bathymetry\experiments\run_analysis.py", line 106, in main
+    unc_cal, bins = calibrate_2d(model, p['ggm'], val, gebco)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\OceanSimple\wangting\seqkf_bathymetry\experiments\run_analysis.py", line 39, in calibrate_2d
+    idx = np.digitize(-model.prediction, bins)
+                      ^^^^^^^^^^^^^^^^^
+TypeError: bad operand type for unary -: 'NoneType'
+Traceback (most recent call last):
+  File "D:\OceanSimple\wangting\seqkf_bathymetry\run_all.py", line 25, in <module>
+    run('run_analysis.py', '--regions', 'mariana')
+  File "D:\OceanSimple\wangting\seqkf_bathymetry\run_all.py", line 18, in run
+    subprocess.run([PY, os.path.join(EXP, script), *extra], check=True)
+  File "subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['D:\\Python311\\python.exe', 'D:\\OceanSimple\\wangting\\seqkf_bathymetry\\experiments\\run_analysis.py', '--regions', 'mariana']' returned non-zero exit status 1.

@@ -1,0 +1,8 @@
+[mariana] roughness done
+[mariana] calibration coverage = 90.0%
+[mariana] realtime frac=0.1: 138.6
+[mariana] realtime frac=0.3: 132.2
+[mariana] realtime frac=0.5: 136.4
+[mariana] realtime frac=0.75: 136.9
+[mariana] realtime frac=1.0: 134.1
+analysis figures + results saved
